@@ -1,0 +1,167 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+int main()
+{
+    cout << "ex.1" << std::endl;
+    cout << "Size of bool: " << sizeof(bool) << " bytes" << std::endl;
+    cout << "Size of char: " << sizeof(char) << " bytes" << std::endl;
+    cout << "Size of int: " << sizeof(int) << " bytes" << std::endl;
+    cout << "Size of float: " << sizeof(float) << " bytes" << std::endl;
+    cout << "Size of double: " << sizeof(double) << " bytes" << std::endl;
+    cout << "Size of long double: " << sizeof(long double) << " bytes" << std::endl;
+    cout << "Size of string: " << sizeof(string) << " bytes" << std::endl;
+    cout << "Size of unsigned short: " << sizeof(unsigned short) << " bytes" << std::endl;
+    cout << "Size of unsigned int: " << sizeof(unsigned int) << " bytes" << std::endl;
+    cout << "Size of unsigned long: " << sizeof(unsigned long) << " bytes" << std::endl;
+    cout << "Size of unsigned long long: " << sizeof(long long) << " bytes" << std::endl;
+
+
+    cout << "ex.2" << endl;
+
+    cout << "a = true" << endl;
+    cout << "b = false" << endl;
+
+    bool a = true;
+    bool b = false;
+
+    cout << "(a&&b) = " << (a && b) << "\n";
+    cout << "(a xor b) = " << (a xor b) << "\n";
+    cout << "(a=!b) = " << (a = !b) << "\n";
+    cout << "(a||b) = " << (a || b) << "\n";
+
+    cout << "ex.3" << endl;
+
+
+    bool sheffer = !(a && b);
+    bool zapret = !a && b;
+    bool strk_prs = !(a || b);
+    bool imp = !(a) || b;
+    bool mod = a xor b;
+    bool kon = a && b;
+    const int con = 1;
+    cout << "a = true" << endl;
+    cout << "b = false" << endl;
+
+    cout << "sheffer = " << sheffer << "\n";
+    cout << "zapret a = " << zapret << "\n";
+    cout << "stroka pirsa = " << strk_prs << "\n";
+    cout << "implication = " << imp << "\n";
+    cout << "mod = " << mod << "\n";
+    cout << "conjuction = " << kon << "\n";
+    cout << "c1 = " << con << "\n";
+
+
+    cout << "ex.4" << endl;
+    char bukva;
+    cout << "Set letter" << endl;
+    cin >> bukva;
+    cout << "ASCII code: " << static_cast<int>(bukva) << endl;
+
+
+    cout << "ex.5" << endl;
+//    char chr;
+//    int nt;
+// float flt;
+  //  double dbl;
+   // long double ldbl;
+   // string str;
+    //bool bll;
+    //unsigned short ushrt;
+    //unsigned int unnt;
+    //unsigned long unlng;
+   // unsigned long long unlnglng;
+
+    cout << "ex.6" << endl;
+    //cout << fixed << setprecision(21);
+    float num_flt = 0.5;
+    float num_flt1 = 0.1;
+
+    double num_dlb = 0.5;
+    double num_dlb1 = 0.1;
+
+    cout << "0.5 = 2 ^ (-1)" << endl;
+
+    cout << "float= " << num_flt << endl;
+    cout << "double= " << num_dlb << endl;
+
+
+    cout << "0.1 != 2 ^n" << endl;
+
+    cout << "float= " << num_flt1 << endl;
+    cout << "double= " << num_dlb1 << endl;
+
+
+
+
+
+    cout << "ex.7" << endl;
+
+
+    cout << "char = 8 bit = 1 byte -128...127 " << endl;
+    cout << "unsigned char = 8 bit = 1 byte 0...255" << endl;
+    cout << "short = 16 bit = 2 byte -32768...32767 " << endl;
+    cout << "unsigned short = 16 bit = 2 byte 0...65535 " << endl;
+    cout << "int = 32 bit = 4 byte -2147483648...2147483647 " << endl;
+    cout << "unsigned int = 32 bit = 4 byte 0...4294967295 " << endl;
+    cout << "long = 64 bit = 8 byte -9223372036854775808...9223372036854775807 " << endl;
+    cout << "long long = 64 bit = 8 byte -9223372036854775808...9223372036854775807 " << endl;
+    cout << "unsigned long long = 64 bit = 8 byte 0...18446744073709551615" << endl;
+    cout << "float = 32 bit = 4 byte -3.40282e+38...3.40282e+38" << endl;
+    cout << "double = 64 bit = 8 byte -1.79769e+308...1.79769e+308" << endl;
+
+
+
+
+
+    cout << "ex.8" << endl;
+
+    cout << fixed << setprecision(6);
+    double celsius;
+    cout << "Temperature(celsius): ";
+    cin >> celsius;
+
+    double cel_fahr_db = (celsius * 9 / 5) + 32;
+    double cel_kelv_db = (celsius + 273.15);
+
+    float cel_fahren_fl = static_cast<float>(cel_fahr_db);
+    float cel_kelv_fl = static_cast<float>(cel_kelv_db);
+
+    int cel_fahren_int = static_cast<int>(cel_fahr_db);
+    int cel_kelv_int = static_cast<float>(cel_kelv_db);
+
+    cout << "fahrenheit float:" << endl;
+
+    cout << cel_fahren_fl << endl;
+
+    cout << "kelvin float:" << endl;
+
+    cout << cel_kelv_fl << endl;
+
+
+    cout << "fahrenheit int:" << endl;
+    cout << cel_fahren_int << endl;
+
+    cout << "kelvin int:" << endl;
+
+    cout << cel_kelv_int << endl;
+
+
+    cout << "fahrenheit double:" << endl;
+    cout << cel_fahr_db << endl;
+    cout << "kelvin double:" << endl;
+    cout << cel_kelv_db << endl;
+
+
+
+
+    cout << "ex.9" << endl;
+
+
+
+
+
+
+
+
+}
